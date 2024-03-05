@@ -1,4 +1,4 @@
-# tsconfig.json :
+# tsconfig.json
 
 - `incremental: true` : Cette option permet d'activer la compilation incrémentielle, ce qui signifie que TypeScript sauvegardera les informations de compilation dans des fichiers .tsbuildinfo. Cela permet une compilation plus rapide en ne recompilant que les fichiers modifiés depuis la dernière compilation.
 
