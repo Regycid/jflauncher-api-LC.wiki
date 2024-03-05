@@ -1,8 +1,8 @@
 Le fichier package.json est un fichier de configuration utilisé dans les projets npm (Node Package Manager). Il contient des informations sur le projet, ses dépendances, les scripts à exécuter et d'autres informations nécessaires.
 
-`name`: `jflauncher-api` : C'est le nom du projet.
-`version`: `1.0.0` : C'est la version actuelle du projet.
-`description`: `Listing and download modpack version api` : C'est une brève description du projet.
+- `name: jflauncher-api` : C'est le nom du projet.
+- `version: 1.0.0` : C'est la version actuelle du projet.
+- `description: Listing and download modpack version api` : C'est une brève description du projet.
 `main`: `src/server.ts` : C'est le point d'entrée principal du projet, c'est-à-dire le fichier qui sera exécuté lorsque le projet sera lancé.
 `repository`: `https://github.com/dragonir44/jflauncher-api` : C'est l'URL du dépôt Git où le code source du projet est hébergé.
 `author`: `dragonir44` : C'est le nom de l'auteur du projet.
