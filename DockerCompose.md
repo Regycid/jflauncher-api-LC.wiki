@@ -1,6 +1,6 @@
 # DockerCompose
 
-Ce fichier `docker-compose.yml` est utilisé pour définir et configurer les services d'une application qui seront exécutés dans des conteneurs Docker. Chaque service est défini sous la clé `services` et peut avoir des propriétés spécifiques telles que `container_name`, `image`, `environment`, `restart`, `depends_on`, `healthcheck`, `ports`, et `volumes`.
+Le fichier `docker-compose.yml` est utilisé pour définir et configurer les services d'une application qui seront exécutés dans des conteneurs Docker. Chaque service est défini sous la clé `services` et peut avoir des propriétés spécifiques telles que `container_name`, `image`, `environment`, `restart`, `depends_on`, `healthcheck`, `ports`, et `volumes`.
 
 Dans cet exemple, nous avons trois services définis : `api`, `proxy`, et `portainer`.
 
