@@ -2,9 +2,9 @@
 
 Le fichier Dockerfile est utilisé pour créer une image Docker avec TypeScript. 
 
-'FROM' node:21.6-slim: Cette instruction spécifie l'image de base à utiliser pour construire votre image Docker. Dans ce cas, il utilise l'image node:21.6-slim, qui est une version légère de Node.js.
+`FROM` node:21.6-slim: Cette instruction spécifie l'image de base à utiliser pour construire votre image Docker. Dans ce cas, il utilise l'image node:21.6-slim, qui est une version légère de Node.js.
 
-RUN apt update && apt install -y curl; apt clean: Cette instruction met à jour les packages du système d'exploitation de l'image de base et installe le package curl. Ensuite, elle nettoie le cache des paquets pour réduire la taille de l'image finale.
+`RUN` apt update && apt install -y curl; apt clean: Cette instruction met à jour les packages du système d'exploitation de l'image de base et installe le package curl. Ensuite, elle nettoie le cache des paquets pour réduire la taille de l'image finale.
 
 RUN mkdir /app: Cette instruction crée un répertoire /app à l'intérieur de l'image Docker, qui sera utilisé comme répertoire de travail pour votre application.
 
