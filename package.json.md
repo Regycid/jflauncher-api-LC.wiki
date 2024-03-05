@@ -1,3 +1,5 @@
+# Package.json
+
 Le fichier package.json est un fichier de configuration utilisé dans les projets npm (Node Package Manager). Il contient des informations sur le projet, ses dépendances, les scripts à exécuter et d'autres informations nécessaires.
 
 - `name: jflauncher-api` : C'est le nom du projet.
