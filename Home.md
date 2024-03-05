@@ -1,8 +1,8 @@
 Bienvenue sur le wiki jflauncher-api-LC !
 
+- [Configuration](https://github.com/Regycid/jflauncher-api-LC/wiki/package.json)
 - [DockerCompose](https://github.com/Regycid/jflauncher-api-LC/wiki/DockerCompose)
 - [DockerFile](https://github.com/Regycid/jflauncher-api-LC/wiki/DockerFile)
-- [Configuration](https://github.com/Regycid/jflauncher-api-LC/wiki/package.json)
 - Utilisation
 
 
