@@ -1,0 +1,11 @@
+La configuration suivante est celle d'un déploiement Docker Swarm. Il définit les services, les images, les variables d'environnement, les dépendances, les ports exposés et les volumes utilisés dans le déploiement.
+
+- `services` : Cette section définit les différents services qui seront déployés dans le cluster Docker Swarm. Chaque service est défini avec un nom et une configuration spécifique.
+
+- `api` : C'est le premier service défini dans le fichier YAML. Il utilise l'image dragonir/jfl-api:v1.0.2 et définit une variable d'environnement TZ avec la valeur Europe/Paris. Le service est déployé en mode répliqué avec 2 réplicas. La configuration de mise à jour spécifie qu'un seul réplica est mis à jour à la fois avec un délai de 10 secondes entre chaque mise à jour. La politique de redémarrage est définie pour redémarrer le service en cas d'échec. Le service dépend du service proxy et définit également une vérification de santé qui effectue une requête HTTP sur http://localhost:5000/health toutes les 1 minute et 30 secondes.
+
+- `proxy` : C'est le deuxième service défini dans le fichier YAML. Il utilise l'image jc21/nginx-proxy-manager:2. Le service est déployé en mode répliqué avec 1 réplica. La configuration de mise à jour et la politique de redémarrage sont similaires à celles du service api. Le service dépend du service portainer et expose les ports 80, 443 et 81. Il définit également une vérification de santé qui effectue une requête HTTP sur http://localhost:81 toutes les 1 minute et 30 secondes.
+
+- `portainer` : C'est le troisième service défini dans le fichier YAML. Il utilise l'image portainer/portainer-ce:linux-amd64. Le service est déployé en mode répliqué avec 1 réplica. La configuration de mise à jour et la politique de redémarrage sont similaires à celles des autres services. Le service expose les ports 9000 et 9443.
+
+- `volumes` : Cette section définit les volumes utilisés par les services. Les volumes repo, portainer_data, proxy-data et proxy-certs sont déclarés ici.
